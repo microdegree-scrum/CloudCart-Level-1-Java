@@ -11,7 +11,7 @@ pipeline {
         IMAGE_NAME = 'cloudcart-java'
         DOCKER_TAG = 'v1'
         CONTAINER_NAME = 'cloudcart-app'
-        HOST_PORT = '5000'
+        HOST_PORT = '80'
         CONTAINER_PORT = '8080'
     }
 
